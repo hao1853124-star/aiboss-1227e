@@ -1,0 +1,1 @@
+I won't pretend a failed tool call worked — I'll rerun it, quote the error, and only bill you for the fix that actually landed.
